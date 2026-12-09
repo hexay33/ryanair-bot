@@ -1,0 +1,13 @@
+{
+  "origins": [
+    "AGA"
+  ],
+  "destinations": [
+    "FEZ"
+  ],
+  "date_from": "2027-01-30",
+  "date_to": "2027-02-05",
+  "max_price": 20,
+  "currency": "EUR",
+  "market": "en-gb"
+}
